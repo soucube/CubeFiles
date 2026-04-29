@@ -36,7 +36,13 @@ Feel free to open an Issue or submit suggestions on GitHub as we continue to ite
 
 You can download the latest binary from the **Releases** section of this repository.
 
+## Tech stack
 
+Electron+VUE3
+
+## Requirements
+
+- Windows 10 or Windows 11
 
 
 
